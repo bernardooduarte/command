@@ -1,4 +1,4 @@
-package com.bernardoduarte.visitor;
+package com.bernardoduarte.command;
 
 public class FormatadorDolarAmericano extends FormatadorEncadeado {
 
@@ -11,3 +11,5 @@ public class FormatadorDolarAmericano extends FormatadorEncadeado {
 		return "US$ " + formatadorInterno.formatar(valor);
 	}
 }
+
+
