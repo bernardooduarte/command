@@ -1,1 +1,1 @@
-# Padr�o Command    
+﻿# Padrão Command
